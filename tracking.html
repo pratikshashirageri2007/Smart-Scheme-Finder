@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Track Application | SheBenefits</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h2>SheBenefits</h2>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="dashboard.html">Dashboard</a>
+        <a href="schemes.html">Schemes</a>
+    </nav>
+</header>
+
+<section class="features">
+    <h1>Track Your Application</h1>
+    <p>Check the current status of your scheme application.</p>
+
+    <div class="card">
+        <label>Application ID</label><br><br>
+        <input type="text" id="applicationId"
+               placeholder="Enter Application ID">
+
+        <br><br>
+
+        <button class="btn" onclick="trackApplication()">
+            Track Status
+        </button>
+
+        <p id="result" style="margin-top:20px;"></p>
+    </div>
+</section>
+
+<footer>
+    <p>© 2026 SheBenefits</p>
+</footer>
+
+<script>
+function trackApplication() {
+    let id = document.getElementById("applicationId").value;
+
+    if (id.trim() === "") {
+        document.getElementById("result").innerHTML =
+            "Please enter your Application ID.";
+    } else {
+        document.getElementById("result").innerHTML =
+            "Application tracking will be connected to the database soon.";
+    }
+}
+</script>
+
+</body>
+</html>
