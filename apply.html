@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Apply for Scheme - SheBenefits</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <h1>SheBenefits</h1>
+    <nav>
+        <a href="index.html">Home</a>
+        <a href="schemes.html">Schemes</a>
+        <a href="dashboard.html">Dashboard</a>
+    </nav>
+</header>
+
+<section class="hero">
+    <h2>Scheme Application Form</h2>
+    <p>Enter your details to begin your application.</p>
+</section>
+
+<section class="container">
+    <form onsubmit="submitApplication(event)">
+
+        <label for="name">Full Name</label>
+        <input type="text" id="name" required>
+
+        <label for="mobile">Mobile Number</label>
+        <input type="tel" id="mobile" pattern="[0-9]{10}"
+               placeholder="10-digit mobile number" required>
+
+        <label for="scheme">Select Scheme</label>
+        <select id="scheme" required>
+            <option value="">Choose a scheme</option>
+            <option>PM Matru Vandana Yojana</option>
+            <option>Sukanya Samriddhi Yojana</option>
+            <option>Stand-Up India</option>
+            <option>Ujjwala Yojana</option>
+        </select>
+
+        <label for="state">State</label>
+        <input type="text" id="state" required>
+
+        <label for="details">Additional Information</label>
+        <textarea id="details" rows="4"></textarea>
+
+        <button type="submit">Submit Application</button>
+
+    </form>
+</section>
+
+<footer>
+    <p>© 2026 SheBenefits. All Rights Reserved.</p>
+</footer>
+
+<script>
+function submitApplication(event) {
+    event.preventDefault();
+    alert("Demo application submitted successfully!");
+}
+</script>
+
+</body>
+</html>
